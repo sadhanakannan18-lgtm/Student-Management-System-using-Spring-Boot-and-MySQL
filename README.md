@@ -10,7 +10,7 @@ A Java Full-Stack backend application built using **Java, Spring Boot, Spring Da
 - Update existing student details
 - Delete student records
 - DTO-based request and response handling
-- Input validation using Jakarta Bean Validatio
+- Input validation using Jakarta Bean Validation
 - Centralized exception handling
 - MySQL database integration
 
