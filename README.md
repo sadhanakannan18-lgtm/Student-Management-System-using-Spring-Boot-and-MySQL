@@ -69,7 +69,7 @@ Create a MySQL database:
 CREATE DATABASE student_db;
 ```
 
-Configure your database connection in `application.properties`:
+Confiure your database connection in `application.properties`:
 
 ```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/student_db
